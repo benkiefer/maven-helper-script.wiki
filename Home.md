@@ -1,0 +1,1 @@
+Welcome to the maven-helper-script wiki!
