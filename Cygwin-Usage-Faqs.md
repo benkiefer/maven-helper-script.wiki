@@ -1,7 +1,5 @@
 _Let me start by saying that I use Cygwin at work and home, and for the most part, I like it. Now, on to the good stuff..._
 
-***
-
 If you've made it through the headache of installing a gem in Cygwin, you're close. 
 
 Odds are, if you're running the Maven helper script in Cygwin, you're probably see something like this:
