@@ -1,4 +1,20 @@
 # Why won't the script run in cygwin?
-If you are having trouble getting the script to run in with Cygwin, you are probably seeing something like this.
+If you've made it through the headache of installing a gem in cygwin, you're close. Keep going. 
+
+When you run the Maven helper script, you probably see something like this:
 
 `<Ruby Install Directory>\bin\ruby.exe: No such file or directory -- /cygdrive/<Ruby Install Directory>/bin/m (LoadError)`
+
+So why is it happening? In short, Ruby and Cygwin don't play nicely together. Cygwin's paths screw with executing the gems you love. But there is good news. You can trick the system.
+
+There is a lot of documentation on getting the `gem install <some gem name>` command working with Cygwin. This fix applies here as well.
+
+In your .bash_profile or .bash_login script, you can add the following:
+
+`alias m=m.bat` 
+
+# How did that fix it?
+
+When you install a gem, a corresponding .bat file is created for the executable files in your script. In the case of the Maven Helper Script, a special "m" file is created and put on your path in order for the script to work. If you don't believe me, crack open your <Ruby Install Directory>\bin folder and check it out. 
+
+Right next to the "m" file, you will  see the "m.bat" file that was automatically generated when you installed the gem. With the change above, when you execute the m command for the Maven Helper Script, you'll hit the .bat file, instead of the "m" file. This will also take care of making sure that Windows file paths are used by the script instead of the Cygwin file paths.
