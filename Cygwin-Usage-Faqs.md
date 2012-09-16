@@ -1,4 +1,6 @@
-> Let me start by saying that I use Cygwin at work and home, and for the most part, I like it. Now, onto the good stuff...
+_Let me start by saying that I use Cygwin at work and home, and for the most part, I like it. Now, onto the good stuff..._
+
+***
 
 If you've made it through the headache of installing a gem in Cygwin, you're close. 
 
