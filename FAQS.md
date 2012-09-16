@@ -1,5 +1,5 @@
 ### How does it work?
-Go check out the [readme](/kingOburgers/maven-helper-script)
+Read the [readme](/kingOburgers/maven-helper-script).
 
 ***
 ### What command line interfaces does the script work in?
