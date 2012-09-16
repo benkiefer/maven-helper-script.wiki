@@ -1,14 +1,14 @@
-If you've made it through the headache of installing a gem in cygwin, you're close. Keep going. 
+If you've made it through the headache of installing a gem in Cygwin, you're close. 
 
-When you run the Maven helper script, you probably see something like this:
+Odds are, if you're running the Maven helper script in Cygwin, you're probably see something like this:
 
 `<Ruby Install Directory>\bin\ruby.exe: No such file or directory -- /cygdrive/<Ruby Install Directory>/bin/m (LoadError)`
 
-So why is it happening? In short, Ruby and Cygwin don't play nicely together. Cygwin's paths screw with executing the gems you love. But there is good news. You can trick the system.
+So why is it happening? In short, Ruby and Cygwin don't play nicely together. Cygwin's paths screw with your ability to execute the ruby gem files on your Path. But there is good news. You can trick the system.
 
 There is a lot of documentation on getting the `gem install <some gem name>` command working with Cygwin. Google for it if you've got questions. That fix applies here as well.
 
-In your .bash_profile or .bash_login script, you can add the following:
+In your ".bash_profile" or ".bash_login" script, you can add the following:
 
 `alias m=m.bat` 
 
