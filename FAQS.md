@@ -1,5 +1,3 @@
-## FAQS
-
 ### What command shells does the script work in?
 I've tested the script in the Windows Command Prompt, Git Bash, and Cygwin.
 
