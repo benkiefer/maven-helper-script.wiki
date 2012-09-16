@@ -14,6 +14,6 @@ In your ".bash_profile" or ".bash_login" script, you can add the following:
 
 ### Why did that change fix the problem?
 
-When you install a gem, a corresponding .bat file is created for the executable files in your script. In the case of the Maven Helper Script, a special "m" file is created and put on your path in order for the script to work. If you don't believe me, crack open your Ruby Install Directory's bin folder and check it out. 
+When you install a gem, a corresponding ".bat" file is created for the executable files in your script. In the case of the Maven Helper Script, a special "m" file is created and put on your path in order for the script to work. If you don't believe me, crack open your Ruby Install Directory's bin folder and check it out. 
 
-Right next to the "m" file, you will  see the "m.bat" file that was automatically generated when you installed the gem. With the change above, when you execute the m command for the Maven Helper Script, you'll hit the .bat file, instead of the "m" file. This will also take care of making sure that Windows file paths are used by the script instead of the Cygwin file paths.
+Right next to the "m" file, you will  see the "m.bat" file that was automatically generated when you installed the gem. With the change above, when you execute the m command for the Maven Helper Script, you'll hit the "m.bat" file, instead of the "m" file. This will also take care of making sure that Windows file paths are used by the script instead of the Cygwin file paths.
