@@ -1,5 +1,3 @@
-
-# Why won't the script run in cygwin?
 If you've made it through the headache of installing a gem in cygwin, you're close. Keep going. 
 
 When you run the Maven helper script, you probably see something like this:
