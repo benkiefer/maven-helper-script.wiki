@@ -1,4 +1,4 @@
-_Let me start by saying that I use Cygwin at work and home, and for the most part, I like it. Now, onto the good stuff..._
+_Let me start by saying that I use Cygwin at work and home, and for the most part, I like it. Now, on to the good stuff..._
 
 ***
 
