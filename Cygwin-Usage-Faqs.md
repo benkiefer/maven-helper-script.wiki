@@ -6,7 +6,7 @@ When you run the Maven helper script, you probably see something like this:
 
 So why is it happening? In short, Ruby and Cygwin don't play nicely together. Cygwin's paths screw with executing the gems you love. But there is good news. You can trick the system.
 
-There is a lot of documentation on getting the `gem install <some gem name>` command working with Cygwin. This fix applies here as well.
+There is a lot of documentation on getting the `gem install <some gem name>` command working with Cygwin. Google for it if you've got questions. That fix applies here as well.
 
 In your .bash_profile or .bash_login script, you can add the following:
 
