@@ -6,5 +6,5 @@ Like all Ruby gems being executed in Cygwin, this one needs some [love](wiki/Cyg
 ***
 
 ### How does it work?
-Go check out the readme[readme](/)
+Go check out the [readme]()
 
