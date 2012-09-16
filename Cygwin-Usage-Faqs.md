@@ -12,7 +12,7 @@ In your .bash_profile or .bash_login script, you can add the following:
 
 `alias m=m.bat` 
 
-# How did that fix it?
+### Why did that change fix the problem?
 
 When you install a gem, a corresponding .bat file is created for the executable files in your script. In the case of the Maven Helper Script, a special "m" file is created and put on your path in order for the script to work. If you don't believe me, crack open your <Ruby Install Directory>\bin folder and check it out. 
 
