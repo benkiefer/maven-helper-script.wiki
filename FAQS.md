@@ -31,7 +31,7 @@ You can then create an m.yml file that looks like:
     arguments:
       - -ff
 
-If you think of something else, let me know and I'll share it!
+If you think of something else, let me know and I'll share it.
 
 
 
