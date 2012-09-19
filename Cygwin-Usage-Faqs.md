@@ -14,7 +14,7 @@ In your ".bash_profile" or ".bash_login" script, you can add the following:
 
 `alias m=m.bat` 
 
-but this can screw around with any other shells that are using the same login script and working fine (ahem... git bash). If you are concerned about this, try:
+but this can screw around with any other shells that are using the same login script and working fine (like git bash). If you are concerned about this, try:
 
     case "uname" in *CYGWIN*)
         #
