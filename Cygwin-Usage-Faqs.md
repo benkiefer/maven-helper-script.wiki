@@ -16,11 +16,8 @@ In your ".bash_profile" or ".bash_login" script, you can add the following:
 
 but this can screw around with any other shells that are using the same login script and working fine (ahem... git bash). If you are concerned about this, try:
 
-case `uname` in *CYGWIN*)
+case "uname" in *CYGWIN*)
 #
-alias gem=gem.bat
-alias rake=rake.bat
-alias irb=irb.bat
 alias m=m.bat
 #
 esac
