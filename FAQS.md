@@ -31,6 +31,8 @@ You can then create an m.yml file that looks like:
     arguments:
       - -ff
 
+Just keep in mind that you need to be in the same directory or a sub directory of the reactor. You won't be able to execute the commands from an adjacent directory. You can get around this in bash by creating an alias to the reactor directory (ex: alias r=c:/reactor) and then chaining commands together (ex: r && m ci 1).
+
 If you think of something else, let me know and I'll share it.
 
 
